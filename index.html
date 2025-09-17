@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Gestão Empresarial</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">
+                <h2>GestãoPro</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#dashboard">Dashboard</a></li>
+                <li><a href="#vendas">Vendas</a></li>
+                <li><a href="#estoque">Estoque</a></li>
+                <li><a href="#relatorios">Relatórios</a></li>
+            </ul>
+            <div class="user-menu">
+                <span>Admin</span>
+                <div class="avatar">A</div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <section id="dashboard" class="dashboard">
+            <h1>Dashboard Executivo</h1>
+            
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">💰</div>
+                    <div class="stat-info">
+                        <h3>Receita Total</h3>
+                        <p class="stat-value">R$ 125.430</p>
+                        <span class="stat-change positive">+12.5%</span>
+                    </div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon">📊</div>
+                    <div class="stat-info">
+                        <h3>Vendas do Mês</h3>
+                        <p class="stat-value">1.247</p>
+                        <span class="stat-change positive">+8.3%</span>
+                    </div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon">👥</div>
+                    <div class="stat-info">
+                        <h3>Clientes Ativos</h3>
+                        <p class="stat-value">3.892</p>
+                        <span class="stat-change positive">+15.2%</span>
+                    </div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon">📦</div>
+                    <div class="stat-info">
+                        <h3>Produtos em Estoque</h3>
+                        <p class="stat-value">15.643</p>
+                        <span class="stat-change negative">-2.1%</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="charts-section">
+                <div class="chart-container">
+                    <h3>Vendas por Mês</h3>
+                    <div class="chart">
+                        <canvas id="salesChart" width="400" height="200"></canvas>
+                    </div>
+                </div>
+                
+                <div class="recent-activities">
+                    <h3>Atividades Recentes</h3>
+                    <div class="activity-list">
+                        <div class="activity-item">
+                            <div class="activity-icon">🛒</div>
+                            <div class="activity-content">
+                                <p><strong>Nova venda realizada</strong></p>
+                                <span>Cliente: João Silva - R$ 1.250,00</span>
+                                <time>há 5 minutos</time>
+                            </div>
+                        </div>
+                        
+                        <div class="activity-item">
+                            <div class="activity-icon">📦</div>
+                            <div class="activity-content">
+                                <p><strong>Produto adicionado ao estoque</strong></p>
+                                <span>Notebook Dell - 50 unidades</span>
+                                <time>há 15 minutos</time>
+                            </div>
+                        </div>
+                        
+                        <div class="activity-item">
+                            <div class="activity-icon">👤</div>
+                            <div class="activity-content">
+                                <p><strong>Novo cliente cadastrado</strong></p>
+                                <span>Maria Santos - Empresa XYZ</span>
+                                <time>há 1 hora</time>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="vendas" class="section">
+            <h2>Módulo de Vendas</h2>
+            <div class="module-content">
+                <div class="sales-table">
+                    <h3>Vendas Recentes</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Cliente</th>
+                                <th>Produto</th>
+                                <th>Valor</th>
+                                <th>Status</th>
+                                <th>Data</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>#001</td>
+                                <td>João Silva</td>
+                                <td>Notebook Dell</td>
+                                <td>R$ 2.500,00</td>
+                                <td><span class="status completed">Concluída</span></td>
+                                <td>15/09/2025</td>
+                            </tr>
+                            <tr>
+                                <td>#002</td>
+                                <td>Maria Santos</td>
+                                <td>Mouse Gamer</td>
+                                <td>R$ 150,00</td>
+                                <td><span class="status pending">Pendente</span></td>
+                                <td>14/09/2025</td>
+                            </tr>
+                            <tr>
+                                <td>#003</td>
+                                <td>Carlos Oliveira</td>
+                                <td>Teclado Mecânico</td>
+                                <td>R$ 300,00</td>
+                                <td><span class="status completed">Concluída</span></td>
+                                <td>13/09/2025</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section id="estoque" class="section">
+            <h2>Controle de Estoque</h2>
+            <div class="module-content">
+                <div class="inventory-grid">
+                    <div class="inventory-item">
+                        <h4>Notebooks</h4>
+                        <p class="stock-count">125 unidades</p>
+                        <div class="stock-bar">
+                            <div class="stock-fill" style="width: 75%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="inventory-item">
+                        <h4>Smartphones</h4>
+                        <p class="stock-count">89 unidades</p>
+                        <div class="stock-bar">
+                            <div class="stock-fill" style="width: 60%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="inventory-item">
+                        <h4>Acessórios</h4>
+                        <p class="stock-count">234 unidades</p>
+                        <div class="stock-bar">
+                            <div class="stock-fill" style="width: 90%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="relatorios" class="section">
+            <h2>Relatórios Gerenciais</h2>
+            <div class="module-content">
+                <div class="reports-grid">
+                    <div class="report-card">
+                        <h4>Relatório de Vendas</h4>
+                        <p>Análise completa das vendas do período</p>
+                        <button class="btn-primary">Gerar Relatório</button>
+                    </div>
+                    
+                    <div class="report-card">
+                        <h4>Relatório Financeiro</h4>
+                        <p>Demonstrativo de receitas e despesas</p>
+                        <button class="btn-primary">Gerar Relatório</button>
+                    </div>
+                    
+                    <div class="report-card">
+                        <h4>Relatório de Estoque</h4>
+                        <p>Controle de produtos e movimentações</p>
+                        <button class="btn-primary">Gerar Relatório</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const navLinks = document.querySelectorAll('.nav-menu a');
+            const sections = document.querySelectorAll('section');
+
+            navLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href').substring(1);
+                    
+                    sections.forEach(section => {
+                        section.style.display = 'none';
+                    });
+                    
+                    document.getElementById(targetId).style.display = 'block';
+                    
+                    navLinks.forEach(l => l.classList.remove('active'));
+                    this.classList.add('active');
+                });
+            });
+
+            const canvas = document.getElementById('salesChart');
+            const ctx = canvas.getContext('2d');
+            
+            const data = [65, 78, 90, 81, 95, 88, 92];
+            const months = ['Jan', 'Fev', 'Mar', 'Abr', 'Mai', 'Jun', 'Jul'];
+            
+            const maxValue = Math.max(...data);
+            const barWidth = canvas.width / data.length;
+            const barMaxHeight = canvas.height - 40;
+            
+            ctx.fillStyle = '#4f46e5';
+            
+            data.forEach((value, index) => {
+                const barHeight = (value / maxValue) * barMaxHeight;
+                const x = index * barWidth + 10;
+                const y = canvas.height - barHeight - 20;
+                
+                ctx.fillRect(x, y, barWidth - 20, barHeight);
+                
+                ctx.fillStyle = '#6b7280';
+                ctx.font = '12px Inter';
+                ctx.textAlign = 'center';
+                ctx.fillText(months[index], x + (barWidth - 20) / 2, canvas.height - 5);
+                
+                ctx.fillStyle = '#4f46e5';
+            });
+
+            document.getElementById('dashboard').style.display = 'block';
+            document.querySelector('.nav-menu a[href="#dashboard"]').classList.add('active');
+        });
+    </script>
+</body>
+</html>
